@@ -3,48 +3,316 @@
     "nome": "iFood Benefícios",
     "segmento": "Alimentação + Multi",
     "presenca_brasil": "Nacional",
-    "score_total": 92.5
+    "score_total": 92.5,
+    "registro_pat": "190674241",
+    "descricao": "Ecossistema completo de benefícios com foco em alimentação, refeição e bem-estar. Destaca-se pelo modelo de taxa zero genuína e pelo ecossistema proprietário.",
+    "diferenciais": [
+      "Taxa Zero genuína (sem taxa administrativa ou adesão)",
+      "Clube iFood com 5 cupons mensais de desconto",
+      "Vale Bônus de R$250 sem custo para empresa",
+      "Colab+ (pacote saúde) por R$16,90/mês",
+      "9 saldos distintos para máxima flexibilidade",
+      "Ecossistema gera R$262/colaborador/mês em valor agregado"
+    ],
+    "caracteristicas": {
+      "bandeira": "Arranjo Aberto (ELO/VISA/Mastercard)",
+      "target": "PME, Mid-market, Enterprise",
+      "modalidade_pat": true,
+      "modalidade_flex": true,
+      "taxa_zero": true,
+      "cashback": true,
+      "saude": true,
+      "academia": false,
+      "saldo_dinamico": true,
+      "vale_bonus": true,
+      "cupons_desconto": true,
+      "cartao_unico": true,
+      "gestao_despesas": true
+    },
+    "noticias": [
+      "Lançamento do Colab+ com planos a partir de R$16,90",
+      "Clube iFood oferece 5 cupons mensais com descontos exclusivos",
+      "Vale Bônus de R$250 disponível para novos clientes"
+    ]
   },
-  "alelo": {
-    "nome": "Alelo",
+  "pluxee": {
+    "nome": "Pluxee (ex-Sodexo)",
     "segmento": "Multi-benefícios",
     "presenca_brasil": "Nacional",
-    "score_total": 89.0
-  },
-  "sodexo": {
-    "nome": "Sodexo",
-    "segmento": "Multi-benefícios",
-    "presenca_brasil": "Nacional",
-    "score_total": 88.5
+    "score_total": 88.5,
+    "registro_pat": "Ativo",
+    "descricao": "Tradicional player global de benefícios, recém-rebranded como Pluxee. Oferece soluções integradas com foco em conformidade e compliance.",
+    "diferenciais": [
+      "Taxa Zero implementada em 2024",
+      "Conformidade PAT garantida",
+      "Marca global estabelecida",
+      "Soluções integradas de benefícios",
+      "Grande rede de aceitação"
+    ],
+    "caracteristicas": {
+      "bandeira": "Arranjo Aberto",
+      "target": "Enterprise, Mid-market",
+      "modalidade_pat": true,
+      "modalidade_flex": true,
+      "taxa_zero": true,
+      "cashback": false,
+      "saude": true,
+      "academia": false,
+      "saldo_dinamico": false,
+      "vale_bonus": false,
+      "cupons_desconto": false,
+      "cartao_unico": true,
+      "gestao_despesas": true
+    },
+    "noticias": [
+      "Rebranding de Sodexo para Pluxee em 2024",
+      "Implementação de taxa zero no mercado brasileiro",
+      "Expansão de parcerias com estabelecimentos"
+    ]
   },
   "ticket": {
-    "nome": "Ticket",
+    "nome": "Ticket (Edenred)",
     "segmento": "Multi-benefícios",
     "presenca_brasil": "Nacional",
-    "score_total": 87.0
+    "score_total": 87.0,
+    "registro_pat": "Ativo",
+    "descricao": "Líder histórico em vale-alimentação e refeição. Destaca-se pela inovação do Saldo Dinâmico e pela ampla base de clientes.",
+    "diferenciais": [
+      "Saldo Dinâmico - inovação exclusiva",
+      "Marca tradicional e consolidada",
+      "Maior rede de aceitação do mercado",
+      "Forte presença em grandes empresas",
+      "Pioneira em soluções de benefícios no Brasil"
+    ],
+    "caracteristicas": {
+      "bandeira": "Arranjo Aberto",
+      "target": "Enterprise, Mid-market",
+      "modalidade_pat": true,
+      "modalidade_flex": true,
+      "taxa_zero": false,
+      "cashback": false,
+      "saude": false,
+      "academia": false,
+      "saldo_dinamico": true,
+      "vale_bonus": false,
+      "cupons_desconto": false,
+      "cartao_unico": true,
+      "gestao_despesas": true
+    },
+    "noticias": [
+      "Lançamento do Saldo Dinâmico - flexibilização dentro do PAT",
+      "Expansão da rede credenciada",
+      "Novos produtos digitais em desenvolvimento"
+    ]
   },
   "vr": {
     "nome": "VR Benefícios",
     "segmento": "Multi-benefícios",
     "presenca_brasil": "Nacional",
-    "score_total": 86.5
+    "score_total": 86.5,
+    "registro_pat": "Ativo",
+    "descricao": "Uma das maiores e mais tradicionais empresas de benefícios do Brasil, com forte penetração em todos os segmentos.",
+    "diferenciais": [
+      "Tradição de mais de 30 anos no mercado",
+      "Base instalada robusta",
+      "Ampla rede de estabelecimentos",
+      "Presença nacional consolidada",
+      "Variedade de produtos e serviços"
+    ],
+    "caracteristicas": {
+      "bandeira": "Arranjo Aberto",
+      "target": "Enterprise, Mid-market, PME",
+      "modalidade_pat": true,
+      "modalidade_flex": true,
+      "taxa_zero": false,
+      "cashback": false,
+      "saude": true,
+      "academia": false,
+      "saldo_dinamico": false,
+      "vale_bonus": false,
+      "cupons_desconto": false,
+      "cartao_unico": true,
+      "gestao_despesas": true
+    },
+    "noticias": [
+      "Investimento em digitalização da jornada do cliente",
+      "Expansão de parcerias estratégicas",
+      "Novos produtos para PMEs"
+    ]
   },
-  "ben_visa_vale": {
-    "nome": "Ben Visa Vale",
-    "segmento": "Vale-alimentação",
+  "caju": {
+    "nome": "Caju",
+    "segmento": "Multi-benefícios Tech",
     "presenca_brasil": "Nacional",
-    "score_total": 75.0
+    "score_total": 78.0,
+    "registro_pat": "Ativo",
+    "descricao": "Fintech focada em benefícios flexíveis com ênfase em compliance e segurança jurídica.",
+    "diferenciais": [
+      "Segurança jurídica e compliance reforçados",
+      "Plataforma 100% digital",
+      "Flexibilidade de categorias",
+      "Gestão simplificada para RH",
+      "Atendimento especializado"
+    ],
+    "caracteristicas": {
+      "bandeira": "Arranjo Aberto",
+      "target": "PME, Mid-market",
+      "modalidade_pat": true,
+      "modalidade_flex": true,
+      "taxa_zero": true,
+      "cashback": false,
+      "saude": false,
+      "academia": false,
+      "saldo_dinamico": true,
+      "vale_bonus": false,
+      "cupons_desconto": false,
+      "cartao_unico": true,
+      "gestao_despesas": true
+    },
+    "noticias": [
+      "Rodada de investimento série B concluída",
+      "Expansão da equipe e do portfólio",
+      "Novos recursos de compliance lançados"
+    ]
   },
   "flash": {
     "nome": "Flash",
-    "segmento": "Multi-benefícios",
+    "segmento": "Multi-benefícios Tech",
     "presenca_brasil": "Nacional",
-    "score_total": 72.5
+    "score_total": 72.5,
+    "registro_pat": "Ativo",
+    "descricao": "Benefícios flexíveis com foco em tecnologia e experiência do usuário, voltada para PMEs e Mid-market.",
+    "diferenciais": [
+      "Plataforma tech-first",
+      "Arranjo aberto para máxima aceitação",
+      "Foco em PMEs e startups",
+      "Interface moderna e intuitiva",
+      "Onboarding simplificado"
+    ],
+    "caracteristicas": {
+      "bandeira": "Arranjo Aberto",
+      "target": "PME, Mid-market",
+      "modalidade_pat": true,
+      "modalidade_flex": true,
+      "taxa_zero": true,
+      "cashback": false,
+      "saude": false,
+      "academia": false,
+      "saldo_dinamico": true,
+      "vale_bonus": false,
+      "cupons_desconto": false,
+      "cartao_unico": true,
+      "gestao_despesas": true
+    },
+    "noticias": [
+      "Parceria com novos estabelecimentos",
+      "Novos recursos de gestão lançados",
+      "Expansão em regiões específicas"
+    ]
   },
   "swile": {
     "nome": "Swile",
-    "segmento": "Multi-benefícios",
+    "segmento": "Multi-benefícios Tech",
     "presenca_brasil": "Regional",
-    "score_total": 68.0
+    "score_total": 68.0,
+    "registro_pat": "Ativo",
+    "descricao": "Player europeu entrante no mercado brasileiro, focado em benefícios flexíveis e experiência mobile-first.",
+    "diferenciais": [
+      "Experiência europeia em benefícios",
+      "App mobile-first",
+      "Design moderno e gamificação",
+      "Foco em inovação e UX",
+      "Modelo flexível de benefícios"
+    ],
+    "caracteristicas": {
+      "bandeira": "Arranjo Aberto",
+      "target": "PME, Mid-market",
+      "modalidade_pat": true,
+      "modalidade_flex": true,
+      "taxa_zero": true,
+      "cashback": false,
+      "saude": false,
+      "academia": false,
+      "saldo_dinamico": false,
+      "vale_bonus": false,
+      "cupons_desconto": false,
+      "cartao_unico": true,
+      "gestao_despesas": true
+    },
+    "noticias": [
+      "Entrada no mercado brasileiro",
+      "Expansão gradual de operações",
+      "Novos recursos para gestão de equipes"
+    ]
+  },
+  "wellhub": {
+    "nome": "Wellhub (ex-Gympass)",
+    "segmento": "Bem-estar e Academia",
+    "presenca_brasil": "Nacional",
+    "score_total": 85.0,
+    "registro_pat": "Não se aplica",
+    "descricao": "Plataforma líder em benefícios de bem-estar corporativo, focada em academias, saúde mental e qualidade de vida.",
+    "diferenciais": [
+      "Maior rede de academias do Brasil",
+      "Plataforma de bem-estar completa",
+      "Saúde mental e terapia inclusos",
+      "App integrado e gamificação",
+      "Presença global"
+    ],
+    "caracteristicas": {
+      "bandeira": "Não se aplica",
+      "target": "Enterprise, Mid-market",
+      "modalidade_pat": false,
+      "modalidade_flex": false,
+      "taxa_zero": false,
+      "cashback": false,
+      "saude": true,
+      "academia": true,
+      "saldo_dinamico": false,
+      "vale_bonus": false,
+      "cupons_desconto": false,
+      "cartao_unico": false,
+      "gestao_despesas": false
+    },
+    "noticias": [
+      "Rebranding de Gympass para Wellhub",
+      "Expansão de categorias de bem-estar",
+      "Parcerias com plataformas de saúde mental"
+    ]
+  },
+  "totalpass": {
+    "nome": "TotalPass",
+    "segmento": "Bem-estar e Benefícios",
+    "presenca_brasil": "Nacional",
+    "score_total": 70.0,
+    "registro_pat": "Não se aplica",
+    "descricao": "Plataforma de benefícios com foco em bem-estar, cashback e gestão de despesas corporativas.",
+    "diferenciais": [
+      "Cashback em academias e estabelecimentos",
+      "Gestão de despesas integrada",
+      "Cartão corporativo",
+      "Programa 'Surpreenda' com benefícios extras",
+      "Ofertas personalizadas"
+    ],
+    "caracteristicas": {
+      "bandeira": "Arranjo Aberto",
+      "target": "Mid-market, PME",
+      "modalidade_pat": false,
+      "modalidade_flex": true,
+      "taxa_zero": false,
+      "cashback": true,
+      "saude": true,
+      "academia": true,
+      "saldo_dinamico": false,
+      "vale_bonus": false,
+      "cupons_desconto": true,
+      "cartao_unico": true,
+      "gestao_despesas": true
+    },
+    "noticias": [
+      "Lançamento do programa 'Surpreenda'",
+      "Novas parcerias com academias",
+      "Expansão de cashback para mais categorias"
+    ]
   }
 }
