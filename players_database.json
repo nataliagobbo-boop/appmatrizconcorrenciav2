@@ -1,0 +1,50 @@
+{
+  "ifood_beneficios": {
+    "nome": "iFood Benefícios",
+    "segmento": "Alimentação + Multi",
+    "presenca_brasil": "Nacional",
+    "score_total": 92.5
+  },
+  "alelo": {
+    "nome": "Alelo",
+    "segmento": "Multi-benefícios",
+    "presenca_brasil": "Nacional",
+    "score_total": 89.0
+  },
+  "sodexo": {
+    "nome": "Sodexo",
+    "segmento": "Multi-benefícios",
+    "presenca_brasil": "Nacional",
+    "score_total": 88.5
+  },
+  "ticket": {
+    "nome": "Ticket",
+    "segmento": "Multi-benefícios",
+    "presenca_brasil": "Nacional",
+    "score_total": 87.0
+  },
+  "vr": {
+    "nome": "VR Benefícios",
+    "segmento": "Multi-benefícios",
+    "presenca_brasil": "Nacional",
+    "score_total": 86.5
+  },
+  "ben_visa_vale": {
+    "nome": "Ben Visa Vale",
+    "segmento": "Vale-alimentação",
+    "presenca_brasil": "Nacional",
+    "score_total": 75.0
+  },
+  "flash": {
+    "nome": "Flash",
+    "segmento": "Multi-benefícios",
+    "presenca_brasil": "Nacional",
+    "score_total": 72.5
+  },
+  "swile": {
+    "nome": "Swile",
+    "segmento": "Multi-benefícios",
+    "presenca_brasil": "Regional",
+    "score_total": 68.0
+  }
+}

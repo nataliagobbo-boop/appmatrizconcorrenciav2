@@ -1,0 +1,48 @@
+{
+  "Presença no Mercado": [
+    {
+      "id": "presenca",
+      "pergunta": "Qual a abrangência geográfica?",
+      "tipo": "select",
+      "opcoes": [
+        "Nacional",
+        "Regional",
+        "Local"
+      ]
+    },
+    {
+      "id": "empresas",
+      "pergunta": "Quantas empresas atende?",
+      "tipo": "number"
+    }
+  ],
+  "Portfólio": [
+    {
+      "id": "beneficios",
+      "pergunta": "Quais benefícios oferece?",
+      "tipo": "multiselect",
+      "opcoes": [
+        "Vale Refeição",
+        "Vale Alimentação",
+        "Vale Transporte",
+        "Home Office",
+        "Saúde",
+        "Educação"
+      ]
+    }
+  ],
+  "Canais": [
+    {
+      "id": "canais",
+      "pergunta": "Quais canais de distribuição?",
+      "tipo": "multiselect",
+      "opcoes": [
+        "Cartão Físico",
+        "Cartão Virtual",
+        "App Mobile",
+        "Portal Web",
+        "WhatsApp"
+      ]
+    }
+  ]
+}
